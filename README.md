@@ -49,4 +49,4 @@ This project is licensed under the MIT License.
 
 ## Contact
 - GitHub: [Jashwanth-K-dev](https://github.com/Jashwanth-K-dev)
-- Email: your-email@example.com
+- Email: jashwanthk3170@gmail.com
